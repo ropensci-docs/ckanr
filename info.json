@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "d58760d544116169e47cab6797bb668b6f6b8b13",
+    "author": "Florian Mayer <Florian.Mayer@eagleview.com>",
+    "time": "2026-12-10T06:34:55Z",
+    "files": 1,
+    "merge": false,
+    "message": "Add libmongoc-dev to the devcontainer image\n\nOne4All, a reverse dependency, imports mongolite, which needs libmongoc\nto build. Without it revdepcheck reports One4All as failed before\ninstallation and never checks it. Install libmongoc-dev and explain the\nneed in the package comment.\n"
+  },
+  "repo": "https://github.com/ropensci/ckanr",
+  "pkg": "ckanr",
+  "time": "2026-12-10T07:54:00Z"
+}
