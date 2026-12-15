@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "ec0248e35331ac089ec3222b33f90ad92af7b1cb",
+    "author": "Florian Mayer <Florian.Mayer@eagleview.com>",
+    "time": "2026-12-15T05:45:43Z",
+    "files": 1,
+    "merge": false,
+    "message": "Install R directly on macos-15-intel\n"
+  },
+  "repo": "https://github.com/ropensci/ckanr",
+  "pkg": "ckanr",
+  "time": "2026-12-15T07:07:43Z"
+}
